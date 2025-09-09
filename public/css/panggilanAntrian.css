@@ -1,0 +1,36 @@
+body {
+  background-color: #b3ecf0;
+  font-family: Arial, sans-serif;
+}
+
+.box-antrian {
+  border: 2px solid #007bff;
+  border-radius: 10px;
+  padding: 20px;
+  background: #fff;
+  text-align: center;
+  margin: 20px auto;
+  width: 300px;
+}
+
+.box-antrian h1 {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.next-antrian {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 20px auto;
+  width: 350px;
+  text-align: center;
+}
+
+.date-time {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 14px;
+}
